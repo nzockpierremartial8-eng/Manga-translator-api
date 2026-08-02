@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+easyocr
+googletrans==4.0.0-rc1
+pillow
+python-multipart
+numpy
+torch
+torchvision
